@@ -1,7 +1,7 @@
-# Student Technology Onboarding
-Use this guide to help make sure that you have all of the technology tools necessary for success during your time at Kiski.
-## Bring Your Own Device (BYOD)
-All students are required to bring an approved device to school and to each class. Tablets and desktops are not supported, but are also not prohibited. Use this guide to see if your current laptop or a laptop you want to purchase will meet the requirements for schoolwork.
+# Hardware
+Laptop computers are an essential component for your schoolwork, college applications, and communication needs. All students are required to bring an approved device to school and to each class.
+## System Requirements
+Tablets and desktops are not supported, but are also not prohibited. Use this guide to see if your current laptop or a laptop you want to purchase will meet the requirements:
 ### Operating System (OS)
 _any of the listed:_
 * Microsoft Windows 11
@@ -36,3 +36,10 @@ _either of the listed_
 * Built-in microphone
 ### Formfactor
 * Portable clamshell laptop computer
+## Device Enrollment
+Once you have your device, you're ready to enroll it so that you can securely access all of the necessary software and tools here at Kiski. Follow these instructions to continue:
+* test
+# Software
+As a student at Kiski, you're entitled to a large array of software tools and programs to help you succeed.
+# Accounts
+instructions
