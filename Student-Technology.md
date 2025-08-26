@@ -36,10 +36,19 @@ _either of the listed_
 * Built-in microphone
 ### Formfactor
 * Portable clamshell laptop computer
-## Device Enrollment
-Once you have your device, you're ready to enroll it so that you can securely access all of the necessary software and tools here at Kiski. Follow these instructions to continue:
-* test
 # Software
 As a student at Kiski, you're entitled to a large array of software tools and programs to help you succeed.
-# Accounts
-instructions
+## Educational
+* Adobe Creative Cloud
+* Autodesk Fusion
+* Blackbaud
+* Microsoft Office 365
+* Google Workspace
+## Communication
+* Google Gmail
+* Google Chat
+* Zoom
+## Infrastructure
+*Crowdstrike
+*Printix
+*Verkada
