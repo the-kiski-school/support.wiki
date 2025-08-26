@@ -49,6 +49,6 @@ As a student at Kiski, you're entitled to a large array of software tools and pr
 * Google Chat
 * Zoom
 ## Infrastructure
-*Crowdstrike
-*Printix
-*Verkada
+* Crowdstrike
+* Printix
+* Verkada
