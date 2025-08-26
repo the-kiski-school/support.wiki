@@ -42,7 +42,7 @@ As a student at Kiski, you're entitled to a large array of software tools and pr
 * Adobe Creative Cloud
 * Autodesk Fusion
 * Blackbaud
-* Microsoft Office 365
+* [Microsoft Office 365](https://github.com/the-kiski-school/support/wiki/Software)
 * Google Workspace
 ## Communication
 * Google Gmail
