@@ -1,5 +1,5 @@
 # Microsoft Office 365
-Productivity software including word, Excel, and PowerPoint.
+Productivity software including Word, Excel, and PowerPoint.
 ## Web Client
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
