@@ -38,16 +38,15 @@ _either of the listed_
 * Portable clamshell laptop computer
 # Software
 As a student at Kiski, you're entitled to a large array of software tools and programs to help you succeed.
-## Educational
-* Adobe Creative Cloud
-* Autodesk Fusion
-* Blackbaud
-* [Microsoft Office 365](https://github.com/the-kiski-school/support/wiki/Software)
-* Google Workspace
 ## Communication
-* Google Gmail
-* Google Chat
+* [Google Gmail](https://github.com/the-kiski-school/support/wiki/Software#google-gmail--chat)
 * Zoom
+## Educational
+* [Adobe Creative Cloud](https://github.com/the-kiski-school/support/wiki/Software#adobe-creative-cloud)
+* [Autodesk Fusion](https://github.com/the-kiski-school/support/wiki/Software#autodesk-fusion)
+* [Blackbaud](https://github.com/the-kiski-school/support/wiki/Software#blackbaud)
+* [Microsoft Office 365](https://github.com/the-kiski-school/support/wiki/Software#microsoft-office-365)
+* [Google Workspace]
 ## Infrastructure
 * Crowdstrike
 * Printix
