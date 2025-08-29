@@ -1,5 +1,25 @@
+# Adobe Creative Cloud
+Creative suite including Reader, Photoshop and InDesign.
+
+## Web Client
+1. [Click here](https://www.adobe.com/apps/all/web)
+2. Log in with your Kiski email address
+3. Under **All Apps**  select the application you want
+4. Depending on the application, you can either upload an existing file or create a new document.
+
+## Desktop Client
+1. [Click here](https://www.adobe.com/apps/all/desktop)
+2. Log in with your Kiski email address
+3. Under **All Apps** find the application you want and select **Download**
+4. After the download completes, run the installer
+5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
+6. If prompted, log in with your Kiski email address
+
+***
+
 # Microsoft Office 365
 Productivity software including Word, Excel, and PowerPoint.
+
 ## Web Client
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
