@@ -1,11 +1,31 @@
-# Adobe Creative Cloud
+#Communication
+Keep in touch with your teachers, coaches, classmates, and colleges with these tools.
+## Google Gmail & Chat
+The email and chat platform from Google.
+### Web Client
+1. [Click here](https://mail.google.com/mail/u/0/)
+2. Log in with your Kiski email address
+3. Visit Google's [Learning Center](https://support.google.com/a/users/answer/9789873?co=GENIE.Platform%3DDesktop&oco=1) for advanced tutorials
+### Mobile App
+1. Download the Gmail app
+* [iOS Download](https://itunes.apple.com/app/gmail-email-from-google/id422689480)
+* [Android Download](https://play.google.com/store/apps/details?id=com.google.android.gm)
+2. Log in with your Kiski email address
+3. Visit Google's [Learning Center](https://support.google.com/a/users/answer/9789873?co=GENIE.Platform%3DiOS&oco=1) for advanced tutorials
+## Zoom
+### Web Client
+### Desktop Client
+### Mobile App
+#Educational
+Software used in the classroom or as part of your studies here at Kiski.
+## Adobe Creative Cloud
 Creative suite including Reader, Photoshop and InDesign.
-## Web Client
+### Web Client
 1. [Click here](https://www.adobe.com/apps/all/web)
 2. Log in with your Kiski email address
 3. Under **All Apps**  select the application you want
 4. Depending on the application, you can either upload an existing file or create a new document.
-## Desktop Client
+### Desktop Client
 1. [Click here](https://www.adobe.com/apps/all/desktop)
 2. Log in with your Kiski email address
 3. Under **All Apps** find the application you want and select **Download**
@@ -13,9 +33,9 @@ Creative suite including Reader, Photoshop and InDesign.
 5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
 6. If prompted, log in with your Kiski email address
 ***
-# Autodesk Fusion
+## Autodesk Fusion
 Computer-aided design, manufacturing, and engineering application.
-## Desktop Client
+### Desktop Client
 1. [Click here](https://manage.autodesk.com/?_gl=1*wkavli*_gcl_au*MTA4MDEwNTIzMC4xNzU2NDkxMjc0*FPAU*MTYwOTA5NDExLjE3NTY0OTEyNzQ.*_ga*MTQzMDkxNTc2Mi4xNzU2NDkxMjc0*_ga_NZSJ72N6RX*czE3NTY0OTEyNzQkbzEkZzEkdDE3NTY0OTE5MTUkajM5JGwwJGgw)
 2. Select **Go to products an services**
 3. Locate your product and select **Download**
@@ -23,21 +43,21 @@ Computer-aided design, manufacturing, and engineering application.
 5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
 6. If prompted, log in with your Kiski email address
 ***
-# Blackbaud
+## Blackbaud
 Learning and student information management system.
-## Web Client
+### Web Client
 1. [Click here](https://kiski.myschoolapp.com/app?svcid=edu#login)
 2. Log in with your Kiski email address
 3. Use the navigation bar to view your schedule, classes, and assignments.
 ***
-# Microsoft Office 365
+## Microsoft Office 365
 Productivity software including Word, Excel, and PowerPoint.
-## Web Client
+### Web Client
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
 3. Under **Apps** select the application you want
 4. Select **Create blank document** to start authoring a document or use the **Upload a file** button to edit an existing document located on your desktop
-## Desktop Client (PC or Mac)
+### Desktop Client (PC or Mac)
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
 3. Select **Install apps** and then **Microsoft 365 apps** from the top right
