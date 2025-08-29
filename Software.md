@@ -23,6 +23,13 @@ Computer-aided design, manufacturing, and engineering application.
 5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
 6. If prompted, log in with your Kiski email address
 ***
+#Blackbaud
+Learning and student information management system.
+## Web Client
+1. [Click here](https://kiski.myschoolapp.com/app?svcid=edu#login)
+2. Log in with your Kiski email address
+3. Use the navigation bar to view your schedule, classes, and assignments.
+***
 # Microsoft Office 365
 Productivity software including Word, Excel, and PowerPoint.
 ## Web Client
