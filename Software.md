@@ -1,12 +1,10 @@
 # Adobe Creative Cloud
 Creative suite including Reader, Photoshop and InDesign.
-
 ## Web Client
 1. [Click here](https://www.adobe.com/apps/all/web)
 2. Log in with your Kiski email address
 3. Under **All Apps**  select the application you want
 4. Depending on the application, you can either upload an existing file or create a new document.
-
 ## Desktop Client
 1. [Click here](https://www.adobe.com/apps/all/desktop)
 2. Log in with your Kiski email address
@@ -14,18 +12,24 @@ Creative suite including Reader, Photoshop and InDesign.
 4. After the download completes, run the installer
 5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
 6. If prompted, log in with your Kiski email address
-
 ***
-
+# Autodesk Fusion
+Computer-aided design, manufacturing, and engineering application.
+## Desktop Client
+1. [Click here](https://manage.autodesk.com/?_gl=1*wkavli*_gcl_au*MTA4MDEwNTIzMC4xNzU2NDkxMjc0*FPAU*MTYwOTA5NDExLjE3NTY0OTEyNzQ.*_ga*MTQzMDkxNTc2Mi4xNzU2NDkxMjc0*_ga_NZSJ72N6RX*czE3NTY0OTEyNzQkbzEkZzEkdDE3NTY0OTE5MTUkajM5JGwwJGgw)
+2. Select **Go to products an services**
+3. Locate your product and select **Download**
+4. Follow the on-screen instructions
+5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
+6. If prompted, log in with your Kiski email address
+***
 # Microsoft Office 365
 Productivity software including Word, Excel, and PowerPoint.
-
 ## Web Client
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
 3. Under **Apps** select the application you want
 4. Select **Create blank document** to start authoring a document or use the **Upload a file** button to edit an existing document located on your desktop
-
 ## Desktop Client (PC or Mac)
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
