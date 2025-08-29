@@ -23,7 +23,7 @@ Computer-aided design, manufacturing, and engineering application.
 5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
 6. If prompted, log in with your Kiski email address
 ***
-#Blackbaud
+# Blackbaud
 Learning and student information management system.
 ## Web Client
 1. [Click here](https://kiski.myschoolapp.com/app?svcid=edu#login)
