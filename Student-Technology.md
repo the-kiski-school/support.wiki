@@ -45,7 +45,7 @@ As a student at Kiski, you're entitled to a large array of software tools and pr
 * [Autodesk Fusion](https://github.com/the-kiski-school/support/wiki/Software#autodesk-fusion)
 * [Blackbaud](https://github.com/the-kiski-school/support/wiki/Software#blackbaud)
 * [Microsoft Office 365](https://github.com/the-kiski-school/support/wiki/Software#microsoft-office-365)
-* [Google Workspace]
+* [Google Workspace](https://docs.google.com/)
 ## Infrastructure
 * Crowdstrike
 * [Printix](https://github.com/the-kiski-school/support/wiki/Software#printix)
