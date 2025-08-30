@@ -48,5 +48,5 @@ As a student at Kiski, you're entitled to a large array of software tools and pr
 * [Google Workspace]
 ## Infrastructure
 * Crowdstrike
-* Printix
+* [Printix](https://github.com/the-kiski-school/support/wiki/Software#printix)
 * Verkada
