@@ -75,14 +75,14 @@ Cloud print management.
 ### Printing at Kiski
 Shared printers are placed in public areas in all academic and office buildings at Kiski:
 * McPhail Classroom Center
-> MCC-Copier (First floor, monochrome)
-> MCC-Color Faculty (Second floor, color)
+> * MCC-Copier (First floor, monochrome)
+> * MCC-Color Faculty (Second floor, color)
 * Zeigler Science Center
-> ZSC-Lobby (First floor lobby, color)
+> * ZSC-Lobby (First floor lobby, color)
 * John A. Pidgeon Library
-> JAP-Color (First floor copy room, color)
-> JAP-Copier (First floor copy room, monochrome)
+> * JAP-Color (First floor copy room, color)
+> * JAP-Copier (First floor copy room, monochrome)
 * Alex Schoenbaum Center ("Old Main")
-> ASC-Administration (First floor copy room, monochrome)
-> ASC-Administration Color (First floor copy room, color)
-> ASC-Business (Second floor hallway, monochrome)
+> * ASC-Administration (First floor copy room, monochrome)
+> * ASC-Administration Color (First floor copy room, color)
+> * ASC-Business (Second floor hallway, monochrome)
