@@ -1,4 +1,4 @@
-#Communication
+# Communication
 Keep in touch with your teachers, coaches, classmates, and colleges with these tools.
 ## Google Gmail & Chat
 The email and chat platform from Google.
