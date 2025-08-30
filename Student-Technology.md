@@ -39,8 +39,7 @@ _either of the listed_
 # Software
 As a student at Kiski, you're entitled to a large array of software tools and programs to help you succeed.
 ## Communication
-* [Google Gmail](https://github.com/the-kiski-school/support/wiki/Software#google-gmail--chat)
-* Zoom
+* [Google Gmail & Chat](https://github.com/the-kiski-school/support/wiki/Software#google-gmail--chat)
 ## Educational
 * [Adobe Creative Cloud](https://github.com/the-kiski-school/support/wiki/Software#adobe-creative-cloud)
 * [Autodesk Fusion](https://github.com/the-kiski-school/support/wiki/Software#autodesk-fusion)
