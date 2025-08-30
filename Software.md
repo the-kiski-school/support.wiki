@@ -60,3 +60,29 @@ Productivity software including Word, Excel, and PowerPoint.
 4. Once the download completes, run the installer from your downloads folder
 5. After the installation finishes, launch the application you want from your desktop, start menu, or launcher
 6. If prompted, log in with your Kiski email address
+# Infrastructure
+Tools to help you work with Kiski's physical infrastructure including printers, electronic door locks, and mail
+## Printix
+Cloud print management.
+### Desktop Client (PC or Mac)
+1. [Click here](https://kiski.printix.net/download/#/client)
+2. Select **Sign in with Google** and log in with your Kiski email address
+3. Select **Download Printix Client**
+4. Once the download completes, run the installer from your downloads folder
+5. After the installation finishes, a browser window will appear. If it does not, manually launch the application you want from your desktop, start menu, or launcher. If you cannot find the application, restart your computer.
+6. In the browser window that appears, select **Sign in with Google** and log in with your Kiski email address
+7. Print queues will automatically install on your device. To manually add printers, [click here](https://docshield.tungstenautomation.com/Printix/en_US/help/admin/Printix_admin/t_how_to_add_printers_howto.html#client)
+### Printing at Kiski
+Shared printers are placed in public areas in all academic and office buildings at Kiski:
+* McPhail Classroom Center
+> * MCC-Copier (First floor, monochrome)
+> * MCC-Color Faculty (Second floor, color)
+* Zeigler Science Center
+> * ZSC-Lobby (First floor lobby, color)
+* John A. Pidgeon Library
+> * JAP-Color (First floor copy room, color)
+> * JAP-Copier (First floor copy room, monochrome)
+* Alex Schoenbaum Center ("Old Main")
+> * ASC-Administration (First floor copy room, monochrome)
+> * ASC-Administration Color (First floor copy room, color)
+> * ASC-Business (Second floor hallway, monochrome)
