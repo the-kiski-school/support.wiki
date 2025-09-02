@@ -12,7 +12,7 @@ The email and chat platform from Google.
 * [Android Download](https://play.google.com/store/apps/details?id=com.google.android.gm)
 2. Log in with your Kiski email address
 3. Visit Google's [Learning Center](https://support.google.com/a/users/answer/9789873?co=GENIE.Platform%3DiOS&oco=1) for advanced tutorials
-#Educational
+# Educational
 Software used in the classroom or as part of your studies here at Kiski.
 ## Adobe Creative Cloud
 Creative suite including Reader, Photoshop and InDesign.
