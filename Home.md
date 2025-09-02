@@ -4,7 +4,7 @@ The Kiski School
 
 [1888 Brett Lane, Saltsburg PA, 15681](https://maps.app.goo.gl/uWX5WeGDYWjTikQi6)  
 
-[www.kiski.org](www.kiski.org)  
+[www.kiski.org](https://www.kiski.org)  
 
 ### Get Started
 Welcome to The Kiski School's support wiki, maintained by The Kiski School's Office of Information Technology. Use the this resource to activate your user account and download software for your classes.
