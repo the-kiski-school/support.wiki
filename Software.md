@@ -12,6 +12,18 @@ The email and chat platform from Google.
 * [Android Download](https://play.google.com/store/apps/details?id=com.google.android.gm)
 2. Log in with your Kiski email address
 3. Visit Google's [Learning Center](https://support.google.com/a/users/answer/9789873?co=GENIE.Platform%3DiOS&oco=1) for advanced tutorials
+## Orah
+School safety platform
+### Web Client
+1. [Click here](http://app.orah.com/) or check your Email for an activation link.
+2. Log in with your Kiski email address
+3. Visit Orah's [Success Site](https://success.orah.com/en/articles/425839-getting-started-student-guide#h_786f6d6e1f) for advanced tutorials
+### Mobile App
+1. Download the Orah Student App
+* [iOS Download](https://apps.apple.com/us/app/orah-student-app/id1383553237)
+* [Android Download](https://play.google.com/store/apps/details?id=com.boardingware.studentapp&hl=en_US)
+2. Log in with your Kiski email address
+3. Visit Orah's [Success Site](https://success.orah.com/en/articles/425839-getting-started-student-guide#h_786f6d6e1f) for advanced tutorials
 # Educational
 Software used in the classroom or as part of your studies here at Kiski.
 ## Adobe Creative Cloud
