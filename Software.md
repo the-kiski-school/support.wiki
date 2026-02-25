@@ -107,3 +107,11 @@ Printers added by Printix will function just like regular printers.
 > 1. With a document open, choose **File > Print**, or press **Command+P**.
 > 2. The Print dialog opens, with a preview of your printed document.
 > 3. Under **Printer** choose the printer you want to use from the list.
+## Verkada
+Digital access control and security
+### Mobile App (Android or iOS)
+1. [Download](https://www.verkada.com/access-control/pass/) the mobile app to your device
+2. Open the application and enter your @kiski.org email address.
+3. Either use your JumpCloud credentials or use a passwordless email link to log in.
+4. Enable location, bluetooth, and notification permissions as needed.
+You're now logged in and you can see the doors that you have access to. If your permissions are set up correctly, your phone will automatically detect Verkada readers in your immediate vicinity and unlock the door as you approach. You do not need to take your phone out of your pocket or bag for this to function.
