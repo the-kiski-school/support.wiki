@@ -11,16 +11,15 @@ The following printers are set up for shared use by students and faculty:
 * MCC-First Floor, first floor hallway
 * MCC-Second Floor, second floor hallway
 ### John A. Pidgeon Library
-* JAP-Copier, first floor copy room
+* JAP-Copier, first floor copy room next to the Circulation Desk
 ### Old Main (Alex Schoenbaum Center)
-* ASC-First Floor, first floor copy & stationary room
-* ASC-Second Floor, second floor hallway
+* ASC-First Floor, first floor copy & stationary room next to the Tacke Room
+* ASC-Second Floor, second floor hallway outside of the Business Office
 * ASC-Admissions, first floor admissions lobby
 ### Zeigler Science Center
 * ZSC-First Floor, first floor lobby
 ### Swank Student Center
-* SSC-College Counseling, second floor, College Counseling Office reception
-
+* SSC-College Counseling, second floor inside of the College Counseling Office reception
 
 ## Create your PIN and ID code
 
@@ -112,11 +111,11 @@ With Secure Print, your documents are encrypted, processed as a PDF, and stored 
 
 ## Print a document by file upload
 
-With File Upload, no installation, software, or drivers are required to use the printers. Only a user account is required. File Upload supports printing from iPhone, Android, Mac, Windows, or Linux. Any device that has a web browser and a file system can use File Upload printing.
+With File Upload, no installation, software, or drivers are required to use the printers. Only a user account is required. File Upload supports PDF printing from iPhone, Android, Mac, Windows, or Linux. Any device that has a web browser and a file system can use File Upload printing.
 
-1. Save your file as a PDF
-* _**Note:** Most devices have a built-in PDF printer. To use it, go to **File** then **Print** and select **Save as PDF** as your destination._
+1. Save your file as a **PDF**
+* _**Note:** Most devices and web browsers have a built-in PDF printer. To use it, go to **File** then **Print** and select **Save as PDF** as your destination.
 2. Visit [kiski.printix.net/document-print](https://kiski.printix.net/document-print).
 3. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
-4. Select or drag the PDF to the file upload box
-5. Select the Printer to release the document at or use **Print Anywhere** and then log in with your ID and PIN at the printer.
+4. Select or drag the PDF to the **file upload box**
+5. Select the Printer to release the document at or use **Print Anywhere** and then log in with your ID and PIN at the printer. [Learn more about Print Anywhere](#print-a-document-as-a-student).
