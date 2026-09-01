@@ -71,17 +71,52 @@ Scanning the QR code opens the Printix App in your browser and registers the car
 
 ## Print a document as a Student
 
-With Print Anywhere, after selecting a document to print from your computer, you can go to any available shared printer and start printing at that printer. Your document is kept in the print queue for up to 7 days or until you release it at the printer.
+With Print Anywhere, after selecting a document to print from your computer, you can go to any available shared printer and start printing at that printer. Your document is kept in the print queue for up to 7 days or until you release it at the printer. This is the only printing method supported for students.
 
 1. On your computer, open the item to print.
 2. In the **File** menu, select **Print**
 3. Select Print Anywhere, then select **Print**. 
 * _**Note:** Your document is held in a queue until you release it._
 4. Go to any shared printer and swipe your keycard or use your ID and PIN to log in.
-5. Select
+5. Select the **Home** icon on bottom left of the touchscreen
+6. Select the documents to release, or select **Select all** (the check box in the top right corner).
+7. Select **Print** to release the document to the printer.
+* _**Note:** You may also cancel a print job by selecting it from the list of documents and selecting **Delete**_
 
 
 ## Print a document as an Employee
 
+### Direct Print
+
+Direct print permits instant printing to most shared printers and is only available to employees. Direct print should be used if finishing options are needed through **Print via system dialog** options and if confidentiality is not necessary.
+
+1. On your computer, open the item to print.
+2. In the **File** menu, select **Print**
+3. Select the desired printer, then select **Print**. 
+* _**Note:** You may need to choose **See more** if the desired printer does not appear._
+4. The document will instantly print at the printer.
+
+### Secure Print
+
+With Secure Print, your documents are encrypted, processed as a PDF, and stored in the cloud for up to 7 days. To release the print job, you must log in at the printer.
+
+1. On your computer, open the item to print.
+2. In the **File** menu, select **Print**.
+3. Select Print Anywhere, then select **Print**.
+* _**Note:** You may need to choose **See more** if **Print Anywhere** does not appear._
+4. Go to any shared printer and swipe your keycard or use your ID and PIN to log in.
+5. Select the **Home** icon on bottom left of the touchscreen
+6. Select the documents to release, or select **Select all** (the check box in the top right corner).
+7. Select **Print** to release the document to the printer.
+* _**Note:** You may also cancel a print job by selecting it from the list of documents and selecting **Delete**_
+
 ## Print a document by file upload
 
+With File Upload, no installation, software, or drivers are required to use the printers. Only a user account is required. File Upload supports printing from iPhone, Android, Mac, Windows, or Linux. Any device that has a web browser and a file system can use File Upload printing.
+
+1. Save your file as a PDF
+* Most devices have a built-in PDF printer. To use it, go to **File** then **Print** and select **Save as PDF** as your destination.
+2. Visit [kiski.printix.net/document-print](https://kiski.printix.net/document-print).
+3. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
+4. Select or drag the PDF to the file upload box
+5. Select the Printer to release the document at or use **Print Anywhere** and then log in with your ID and PIN at the printer.
