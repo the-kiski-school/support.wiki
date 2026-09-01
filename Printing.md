@@ -24,7 +24,7 @@ The following printers are set up for shared use by students and faculty:
 ## Create your PIN and ID code
 
 1. Visit [kiski.printix.net](https://kiski.printix.net).
-2. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
+2. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/Username-&-Password).
 3. Open the menu on the top right and select **Cards and Codes**
 4. Select Create to make a PIN code and again get your ID code.
 * _**Important:** These codes will be used to print or copy at the printers. You can reset these codes at any time by repeating these steps._
