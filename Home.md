@@ -19,16 +19,10 @@ Welcome to The Kiski School's support wiki, maintained by The Kiski School's Off
 
 # Staff
 
-Matthew Rosidivito, CISSP
-Director of Technology
+Matthew Rosidivito, CISSP - Director of Technology
 
-Chanaka Waduge
-Technology Support Specialist
+Chanaka Waduge - Technology Support Specialist
 
 # Office & Hours
 
-The Kiski School
-1888 Brett Lane, Saltsburg PA 15681
-
-Swank Student Center, second floor
-School days, 6:30 am - 4:00 pm Eastern
+Swank Student Center, second floor. School days, 6:30 am - 4:00 pm Eastern.
