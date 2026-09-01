@@ -115,7 +115,7 @@ With Secure Print, your documents are encrypted, processed as a PDF, and stored 
 With File Upload, no installation, software, or drivers are required to use the printers. Only a user account is required. File Upload supports printing from iPhone, Android, Mac, Windows, or Linux. Any device that has a web browser and a file system can use File Upload printing.
 
 1. Save your file as a PDF
-* Most devices have a built-in PDF printer. To use it, go to **File** then **Print** and select **Save as PDF** as your destination.
+_Note: * Most devices have a built-in PDF printer. To use it, go to **File** then **Print** and select **Save as PDF** as your destination._
 2. Visit [kiski.printix.net/document-print](https://kiski.printix.net/document-print).
 3. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
 4. Select or drag the PDF to the file upload box
