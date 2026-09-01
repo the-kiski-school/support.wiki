@@ -2,6 +2,8 @@
 
 Shared printers are located in all academic and office buildings on campus. To use printers at Kiski, you must activate your Printix account and download the Printix software to your computer.
 
+**Jump to: [I need to print now!](#Print-a-document-by-file-upload)**
+
 ## Printer locations
 The following printers are set up for shared use by students and faculty:
 
@@ -80,4 +82,6 @@ With Print Anywhere, after selecting a document to print from your computer, you
 
 
 ## Print a document as an Employee
+
+## Print a document by file upload
 
