@@ -11,7 +11,7 @@ The following printers are set up for shared use by students and faculty:
 * MCC-First Floor, first floor hallway
 * MCC-Second Floor, second floor hallway
 ### John A. Pidgeon Library
-* JAP-Copier, first floor copy room next to the Circulation Desk
+* JAP-First Floor, first floor copy room across from the Circulation Desk
 ### Old Main (Alex Schoenbaum Center)
 * ASC-First Floor, first floor copy & stationary room next to the Tacke Room
 * ASC-Second Floor, second floor hallway outside of the Business Office
@@ -31,10 +31,9 @@ The following printers are set up for shared use by students and faculty:
 
 ## Register your key card or fob
 
-1. At a shared printer, swipe your keycard or fob on the scanner
-
 ![Authentication Device Table](https://mediaserver.goepson.com/adaptivemedia/rendition?id=db1fb7ba6c7e5de9ed93774942ad808aa51a7fce&vid=db1fb7ba6c7e5de9ed93774942ad808aa51a7fce&prid=1200Wx1200H&clid=SAPDAM&prclid=banner&assetDescr=AM-Series-Authentication-Device-Table_690x460)
 
+1. At a shared printer, swipe your keycard or fob on the scanner
 2. A 6-digit card registration code appears. The code is valid for 1 hour. Make note of the code.
 3. Register your card using one of the following methods:
 ### Register the card on your computer
