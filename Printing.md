@@ -35,18 +35,18 @@ The following printers are set up for shared use by students and faculty:
 
 1. At a shared printer, swipe your keycard or fob on the scanner
 2. A 6-digit card registration code appears. The code is valid for 1 hour. Make note of the code.
-3. Register your card using one of the following methods:
-### Register the card on your computer
+3. Register your card using **one of the following methods**:
+### **Option A:** Register the card on your computer
 1. Visit [kiski.printix.net](https://kiski.printix.net).
 2. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
 3. Open the menu on the top right and select **Cards and Codes**.
 4. Select **Register card**.
 5. Enter the 6-digit card registration code that the printer displayed and select **Save**.
-### Scan the QR code with the camera on your phone
+### **Option B:** Scan the QR code with the camera on your phone
 1. Use the camera on your phone or tablet to scan the QR code displayed on the printer's touchscreen.
 Scanning the QR code opens the Printix App in your browser and registers the card. You may be prompted to sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
 2. The QR code will automatically register the card to your account.
-### Scan the QR code with the Printix App on your phone
+### **Option C:** Scan the QR code with the Printix App on your phone
 1. Open the Printix App on [Android](https://play.google.com/store/apps/details?id=net.printix.printixapp) or [iPhone](https://itunes.apple.com/us/app/printix-app/id1391512097).
 2. Sign in with Google using your [email address](https://github.com/the-kiski-school/support/wiki/Email) and [password](https://github.com/the-kiski-school/support/wiki/JumpCloud).
 3. Select **Menu** and then **Cards and codes**.
