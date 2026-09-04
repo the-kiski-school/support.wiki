@@ -1,5 +1,5 @@
 # August Schools Health Records Management
-The Kiski School partners with August Schools to perform Health Records Management.
+The Kiski School partners with August Schools to perform Health Records Management. August Health becomes accessible between 24 and 48 hours following a student's enrollment at Kiski.
 
 ## Access August Schools
 1. Navigate to **[kiski.augustschools.com](https://kiski.augustschools.com/)**
