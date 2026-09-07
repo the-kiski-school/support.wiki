@@ -11,7 +11,7 @@ The following printers are set up for shared use by students and faculty:
 * MCC-First Floor, first floor hallway
 * MCC-Second Floor, second floor hallway
 ### John A. Pidgeon Library
-* JAP-First Floor, first floor copy room across from the Circulation Desk
+* JAP-Copier, first floor copy room across from the Circulation Desk
 ### Old Main (Alex Schoenbaum Center)
 * ASC-First Floor, first floor copy & stationary room next to the Tacke Room
 * ASC-Second Floor, second floor hallway outside of the Business Office
