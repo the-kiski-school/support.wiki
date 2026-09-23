@@ -4,6 +4,15 @@ Shared printers are located in all academic and office buildings on campus. To u
 
 **Jump to: [I need to print now!](#Print-a-document-by-file-upload)**
 
+## Paper and finishing support
+Three different printer models are deployed on campus, each with a unique scope of supported features.
+
+| Model | Color | Letter | Legal | 11x17 | Stapling | Scanning | Copying | Secure Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Epson AM 550z | Yes | Yes | Yes | No | Yes | Yes | Yes | Yes |
+| Epson C8090 | Yes | Yes | Yes | Yes | No | Yes | Yes | Yes |
+| Epson STM1000 | No | Yes | No | No | No | No | No | No |
+
 ## Printer locations
 The following printers are set up for shared use by students and faculty:
 
