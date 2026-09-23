@@ -9,26 +9,37 @@ Three different printer models are deployed on campus, each with a unique scope 
 
 | Model | Color | Letter | Legal | 11x17 | Stapling | Scanning | Copying | Secure Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Epson AM 550z | Yes | Yes | Yes | No | Yes | Yes | Yes | Yes |
-| Epson C8090 | Yes | Yes | Yes | Yes | No | Yes | Yes | Yes |
-| Epson STM1000 | No | Yes | No | No | No | No | No | No |
+| Epson AM-C550z | Yes | Yes | Yes | No | Yes | Yes | Yes | Yes |
+| Epson ST-C8090 | Yes | Yes | Yes | Yes | No | Yes | Yes | Yes |
+| Epson ST-M1000 | No | Yes | No | No | No | No | No | No |
 
 ## Printer locations
 The following printers are set up for shared use by students and faculty:
 
 ### McPhail Classroom Center
-* MCC-First Floor, first floor hallway
-* MCC-Second Floor, second floor hallway
+| Queue Name | Printer Model | Location |
+| --- | --- | --- |
+| MCC-First Floor | Epson AM-C550z | First floor hallway |
+| MCC-Second Floor | Epson AM-C550z | Second floor hallway |
 ### John A. Pidgeon Library
-* JAP-Copier, first floor copy room across from the Circulation Desk
+| Queue Name | Printer Model | Location |
+| --- | --- | --- |
+| JAP-Copier | Epson AM-C550z | First floor copy room across from the circulation desk |
+| JAP-Circulation Desk | Epson ST-C8090 | First at circulation desk |
 ### Old Main (Alex Schoenbaum Center)
-* ASC-First Floor, first floor copy & stationary room next to the Tacke Room
-* ASC-Second Floor, second floor hallway outside of the Business Office
-* ASC-Admissions, first floor admissions lobby
+| Queue Name | Printer Model | Location |
+| --- | --- | --- |
+| ASC-First Floor | Epson AM-C550z | First floor copy room next to the Tacke Room |
+| ASC-Admissions | Epson ST-C8090 | First floor admissions lobby |
+| ASC-Second Floor | Epson AM-C550z | Second floor hallway outside of the Business Office |
 ### Zeigler Science Center
-* ZSC-First Floor, first floor lobby
+| Queue Name | Printer Model | Location |
+| --- | --- | --- |
+| ZSC-First Floor | Epson ST-C8090 | First floor lobby |
 ### Swank Student Center
-* SSC-College Counseling, second floor inside of the College Counseling Office reception
+| Queue Name | Printer Model | Location |
+| --- | --- | --- |
+| SSC-College Counseling | Epson ST-C8090 | Second floor in College Counseling Office |
 
 ## Create your PIN and ID code
 
