@@ -1,0 +1,1 @@
+![The Kiski School logo](https://kiski.org/wp-content/uploads/2026/08/logo-whitebg.png) 
