@@ -21,8 +21,7 @@ A multi-layered firewall is used to filter spam and malicious messages before th
 If you are expecting an email and you have not received it, it's possible that the message was filtered as spam. Every morning at around 7:00 am, the **Email Quarantine** will send you a message with the subject "End User Digest" which contains a list of all of the messages that were quarantined.
 1. Open [Gmail](https://mail.google.com).
 2. Check your inbox and open the most recent message from **Email Quarantine**.
-3. Review the messages and select **Release** on any message that you want to remove from quarantine and send to your inbox.
-* _**Note:** It may take a few minutes for the message to release.
+3. Review the messages and select **Release** on any message that you want to remove from quarantine and send to your inbox. It may take a few minutes for the message to release.
 * _**Note:** If the message you are looking for is not in the **Email Quarantine** then it may be in your Gmail Spam folder. Continue to step 4._
 4. On the left menu, select **More** and then **Spam**
 5. Review the messages and check the box next to any email you want to send to remove from Spam and send to your inbox.
