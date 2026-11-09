@@ -30,7 +30,6 @@ The following printers are set up for shared use by students and faculty:
 | Queue Name | Printer Model | Location |
 | --- | --- | --- |
 | ASC-First Floor | Epson AM-C550z | First floor copy room next to the Tacke Room |
-| ASC-Admissions | Epson ST-C8090 | First floor admissions lobby |
 | ASC-Second Floor | Epson AM-C550z | Second floor hallway outside of the Business Office |
 ### Zeigler Science Center
 | Queue Name | Printer Model | Location |
