@@ -84,30 +84,6 @@ Cloud print management.
 4. Once the download completes, run the installer from your downloads folder
 5. After the installation finishes, a browser window will appear. If it does not, manually launch the application you want from your desktop, start menu, or launcher. If you cannot find the application, restart your computer.
 6. In the browser window that appears, select **Sign in with Google** and log in with your Kiski email address
-### Install Printers
-Print queues will automatically install on your device. To manually add printers, [click here](https://docshield.tungstenautomation.com/Printix/en_US/help/admin/Printix_admin/t_how_to_add_printers_howto.html#client). Shared printers are placed in public areas in all academic and office buildings at Kiski:
-* McPhail Classroom Center
-> * MCC-Copier (First floor, monochrome)
-> * MCC-Color Faculty (Second floor, color)
-* Zeigler Science Center
-> * ZSC-Lobby (First floor lobby, color)
-* John A. Pidgeon Library
-> * JAP-Color (First floor copy room, color)
-> * JAP-Copier (First floor copy room, monochrome)
-* Alex Schoenbaum Center ("Old Main")
-> * ASC-Administration (First floor copy room, monochrome)
-> * ASC-Administration Color (First floor copy room, color)
-> * ASC-Business (Second floor hallway, monochrome)
-### Use printers
-Printers added by Printix will function just like regular printers.
-* Windows:
-> 1. With a document open, choose **File > Print**, or press **CTRL+P**.
-> 2. The Print dialog opens, with a preview of your printed document.
-> 3. Under **Printer** choose the printer you want to use from the list.
-* Mac: 
-> 1. With a document open, choose **File > Print**, or press **Command+P**.
-> 2. The Print dialog opens, with a preview of your printed document.
-> 3. Under **Printer** choose the printer you want to use from the list.
 ## Verkada
 Digital access control and security
 ### Mobile App (Android or iOS)
