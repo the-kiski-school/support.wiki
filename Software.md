@@ -66,6 +66,7 @@ Productivity software including Word, Excel, and PowerPoint.
 3. Under **Apps** select the application you want
 4. Select **Create blank document** to start authoring a document or use the **Upload a file** button to edit an existing document located on your desktop
 ### Desktop Client (PC or Mac)
+**As of September 2026, The Kiski School no longer by default provides licenses for the desktop version of Microsoft Office 365. If you require a license, contact us.**
 1. [Click here](https://m365.cloud.microsoft/apps)
 2. Log in with your Kiski email address
 3. Select **Install apps** and then **Microsoft 365 apps** from the top right
